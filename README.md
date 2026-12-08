@@ -170,6 +170,7 @@ docs/         plan, pipeline and database design, evaluation, deployment, decisi
 ## Docs
 | | |
 |---|---|
+| Demo overview (system, stack, demo flow, results) | [`docs/demo.md`](docs/demo.md) |
 | Plan and architecture | [`docs/PLAN.md`](docs/PLAN.md) |
 | Vector DB design | [`docs/vector-db-design.md`](docs/vector-db-design.md) |
 | RAG pipeline | [`docs/rag-pipeline.md`](docs/rag-pipeline.md) |
