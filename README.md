@@ -9,7 +9,7 @@ An assistant that helps expats in **Germany** deal with registration, residence 
 
 > **Live demo:** https://expat-assistant.streamlit.app/
 >
-> Turing College AI Engineering, Sprint 2: advanced RAG with query translation, structured retrieval and tool calling.
+> Advanced RAG with query translation, structured retrieval and tool calling.
 > ⚠️ General information only. **Not legal or tax advice.**
 
 ![An answer with a cited law paragraph and a tool calculation](docs/images/answer.png)
@@ -118,8 +118,8 @@ Retrieval ablation, before/after runs, failure analysis and known issues: [`docs
 Every model is a setting (`MODEL_ANSWER`, `MODEL_STT`, …), so swapping one is a config change plus an eval run.
 
 ## Cost protection
-The app is public and paid from one API key, so Live answers are limited in layers: question length, 20 questions
-per hour per session, 300 per day for the whole app, and a credit limit on the key itself. Read-aloud costs
+The app is public, so Live answers are limited in layers: question length, a per-session limit, a daily limit
+for the whole app, and a credit limit on the API key. Read-aloud costs
 several times a text answer, so it runs only on demand and has its own limits. Without a key or budget the app
 falls back to **Demo mode** with scripted answers, so the link always works. Details: [`docs/deployment.md`](docs/deployment.md).
 
